@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.tasking.ai)",
+      "WebFetch(domain:artificialanalysis.ai)"
+    ]
+  }
+}
